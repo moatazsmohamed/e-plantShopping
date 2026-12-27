@@ -1,3 +1,29 @@
+<!-- project-profile:20261227:start -->
+<p align="center"><img src="docs/project-profile.svg" alt="Paradise Nursery: Browse plants. Build a cart." width="100%" /></p>
+
+<div align="center">
+
+**A React shopping-cart practice project for the course’s plant-store scenario.**
+
+[Course demo](https://moatazsmohamed.github.io/e-plantShopping/) · [Upstream exercise](https://github.com/ibm-developer-skills-network/e-plantShopping) · [Project source](src/)
+
+</div>
+
+## Project profile
+
+IBM Full-Stack JavaScript Developer certificate coursework, forked from the IBM developer skills network. The repository documents the learner implementation, not an independent commercial brand.
+
+- Landing screen and categorized plant cards
+- Redux Toolkit cart state and quantity controls
+- Item totals and cart-count synchronization
+- React, Vite, Redux and CSS
+
+**Repository status:** Course demonstration / upstream fork; no live checkout or commercial activity claimed.
+
+<!-- project-profile:20261227:end -->
+
+---
+
 # e-plantShopping
 
 **Paradise Nursery** shopping application - final project for the IBM Full-Stack JavaScript Developer
