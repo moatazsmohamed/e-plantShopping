@@ -43,3 +43,7 @@ npm run deploy
 ```
 
 Live site: https://moatazsmohamed.github.io/e-plantShopping/
+
+## Review checklist
+
+Run `npm run lint` and `npm run build`, then use `npm run preview`. Check product navigation, cart quantities, item removal and total calculations on desktop and mobile. The [GitHub Pages demo](https://moatazsmohamed.github.io/e-plantShopping/) is a course demonstration, not a live commerce service.
