@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+<title id="title">Paradise Nursery — repository profile</title>
+<desc id="desc">Browse plants. Build a cart. Decorative graphic using the existing project palette; not a product screenshot.</desc>
+<rect width="1200" height="310" rx="20" fill="#f6f8f4"/><rect x="1" y="1" width="1198" height="308" rx="19" fill="none" stroke="#4caf50" stroke-opacity=".36"/>
+<path d="M0 302h1200" stroke="#4caf50" stroke-width="8" opacity=".72"/>
+<circle cx="1150" cy="0" r="220" fill="#45a049" opacity=".09"/>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<text x="66" y="68" fill="#4caf50" font-size="15" font-weight="700" letter-spacing="3">IBM REACT COURSE PROJECT</text>
+<text x="64" y="141" fill="#1f2d24" font-size="57" font-weight="700" letter-spacing="-1.2">Paradise Nursery</text>
+<text x="66" y="192" fill="#1f2d24" font-size="23">Browse plants. Build a cart.</text>
+<rect x="66" y="230" width="9" height="9" rx="2" fill="#4caf50"/><text x="85" y="240" fill="#1f2d24" font-size="14" letter-spacing="2" opacity=".78">PROJECT PROFILE / SOURCE REPOSITORY</text>
+</g><path d="M1001 246V89M1001 179q-65-13-74-69q60-8 74 69M1001 215q71-14 82-74q-67 0-82 74M1001 130q38-62 91-46q-14 48-91 46" stroke="#4caf50" fill="#45a049" fill-opacity=".28" stroke-width="3"/><path d="M958 222h86l-10 26h-66z" fill="#4caf50" opacity=".65"/></svg>
